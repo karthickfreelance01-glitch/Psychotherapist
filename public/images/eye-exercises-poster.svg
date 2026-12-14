@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="15%" r="100%"><stop offset="0" stop-color="#1e3a8a"/><stop offset=".55" stop-color="#0b1f4d"/><stop offset="1" stop-color="#050f2a"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#a5f3fc"/><stop offset=".35" stop-color="#22d3ee"/><stop offset=".7" stop-color="#2563eb"/><stop offset="1" stop-color="#1e1b4b"/></radialGradient>
+    <linearGradient id="txt" x1="0" x2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#a5f3fc"/></linearGradient>
+  </defs>
+  <rect width="900" height="1600" fill="url(#bg)"/>
+  <circle cx="450" cy="560" r="440" fill="url(#glow)"/>
+  <g fill="none" stroke="#93c5fd" stroke-opacity=".14" stroke-width="2">
+    <circle cx="450" cy="560" r="300"/><circle cx="450" cy="560" r="370" stroke-dasharray="6 14"/><circle cx="450" cy="560" r="440"/>
+  </g>
+  <g transform="translate(450 560)">
+    <path d="M-280 0 C -160 -190 160 -190 280 0 C 160 190 -160 190 -280 0 Z" fill="#f8fbff" fill-opacity=".95"/>
+    <circle r="130" fill="url(#iris)"/>
+    <circle r="58" fill="#0b1020"/>
+    <circle cx="-38" cy="-42" r="24" fill="#fff" fill-opacity=".9"/>
+    <circle cx="34" cy="30" r="10" fill="#fff" fill-opacity=".6"/>
+    <path d="M-280 0 C -160 -190 160 -190 280 0" fill="none" stroke="#bfdbfe" stroke-width="9" stroke-linecap="round"/>
+    <g stroke="#93c5fd" stroke-width="7" stroke-linecap="round">
+      <path d="M-190 -134 l-28 -44"/><path d="M-90 -168 l-11 -50"/><path d="M22 -176 l4 -50"/><path d="M128 -154 l22 -46"/><path d="M212 -112 l35 -38"/>
+    </g>
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <rect x="295" y="1130" rx="26" width="310" height="52" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".2"/>
+    <circle cx="332" cy="1156" r="8" fill="#34d399"/>
+    <text x="462" y="1165" font-size="25" font-weight="600" fill="#e2e8f0">FREE DEMO SESSION</text>
+    <text x="450" y="1270" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="-2">Eye Exercises</text>
+    <text x="450" y="1360" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="-2">Demo</text>
+    <text x="450" y="1440" font-size="32" font-weight="500" fill="url(#txt)">Relax tired, strained eyes</text>
+  </g>
+</svg>
